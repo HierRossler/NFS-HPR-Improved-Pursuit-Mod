@@ -22,8 +22,8 @@ A mod for Need for Speed Hot Pursuit Remastered that revamps Hot Pursuit events 
 - **HPRHeliFix:** prevents the helicopter from targeting other cops, including the player, in cop career
 - **HPRNoCopBust:** prevents the player from using the "park bust" mechanic in Interceptor events. I think Interceptor events are already easy as they are, but feel free to remove this if you don't like it
 - **HPRRacerTech:** improves the way AIs use their techs in Hot Pursuit events, for both racer and cop career
-- **Event changes:** many events are changed, including Seacrest Tour, which is now a 91 km Hot Pursuit, and the first five cop career Hot Pursuits, which now have 16 competitors
-- **Hardline+ values:** more damage taken for the player, and better nitrous overall for racers
+- Changes to many events inside the BNDL files, including Seacrest Tour that's now a 91 KM Hot Pursuit, and the first five cop career Hot Pursuits having 16 competitors instead of 8
+- I kept some hardline+ values in the BNDL files, they are; more damage taken from player, and better nitrous overall for racers
 - **Smaller SUV roadblock hitbox:** seriously, the hitbox is way bigger than the car model
 
 # Source code
