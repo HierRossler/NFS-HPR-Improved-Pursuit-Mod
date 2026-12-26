@@ -1,2 +1,39 @@
-# NFS-HPR-16-Competitors-Mod
-This mod changes a lot of the game, mainly Hot Pursuit events
+
+IMPORTANT
+I haven't tested the ASI mods in other people's installs, they're working properly for me
+but there's no guarantee it works for everyone, i hope they do
+
+I included the asi mods source code in the "Source Code" folder
+
+How to install:
+Backup your original files and game folder first, then
+Copy these files into the folder that has "NFS11Remastered.exe"
+
+What's in the mod:
+- HPRMaxComp asi mod, this mod is what make having 16 competitors possible.
+
+- HPRCopFix asi mod:
+  = Prevents AI cops from attacking you if you are also a cop
+  = AI cop busts/wrecks will also count towards your medal progress
+  = Allows the "Race Shutdown" scene to play properly if an AI cop wrecks the last racer
+
+- HPRCopTechDmg asi mod, controls the amount of damage AI cop pursuit techs deal in cop career
+
+- HPRHeliFix asi mod, prevents the helicopter from targeting other cops, including player
+
+- HPRNoCopBust asi mod, prevents player from using the "park bust" mechanic in Interceptor event,
+  i think Interceptor events are already easy as they are, but feel free to remove this if you don't like it
+
+- HPRRacerTech asi mod, improves the way AIs use their techs in Hot Pursuit events, for both racer and cop career
+
+- Changes to many events inside the BNDL files, including Seacrest Tour that's now a 91 KM Hot Pursuit,
+  and the first five cop career Hot Pursuits having 16 competitors instead of 8
+
+- I kept some hardline+ values in the BNDL files, they are; more damage taken from player,
+  and better nitrous overall for racers
+
+- Last but not least, smaller hitbox for SUV roadblock, seriously the hitbox is way bigger than the car model
+
+Credits:
+- EA and Criterion for the game
+- ThirteenAG for the Ultimate ASI Loader
