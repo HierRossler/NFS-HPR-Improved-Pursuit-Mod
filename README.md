@@ -50,4 +50,5 @@ Feel free to redistribute and modify the ASI mods to your liking
 # AI disclosure
 
 I use both Claude Opus and Gemini Neon for these mods. You have to dig into the game's executable to do many of these modifications, since many of the game's mechanics and AI behaviors are contained inside it.
+
 My skill, to put it frankly, is simply not good enough to make these modifications myself.
