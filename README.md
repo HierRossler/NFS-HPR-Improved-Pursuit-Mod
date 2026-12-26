@@ -33,7 +33,7 @@ What's in the mod:
 - Changes to many events inside the BNDL files, including Seacrest Tour that's now a 91 KM Hot Pursuit,
   and the first five cop career Hot Pursuits having 16 competitors instead of 8
 
-- I kept some hardline+ values in the BNDL files, they are; more damage taken from player,
+- I decided to use some hardline+ values in the BNDL files, they are; more damage taken from player,
   and better nitrous overall for racers
 
 - Last but not least, smaller hitbox for SUV roadblock, seriously the hitbox is way bigger than the car model
