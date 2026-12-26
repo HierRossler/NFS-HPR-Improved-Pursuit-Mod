@@ -13,7 +13,7 @@ A collection of ASI mods for Need for Speed Hot Pursuit Remastered that revamps 
 
 # What's in the mod
 
-- **HPRMaxComp:** makes having 16 competitors possible
+- **HPRMaxComp:** makes having 16 competitors possible.
 - **HPRCopFix:**
   - Prevents AI cops from attacking you if you are also a cop.
   - AI cop busts/wrecks also count towards your medal progress.
