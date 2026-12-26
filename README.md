@@ -17,9 +17,9 @@ What's in the mod:
 - HPRMaxComp asi mod, this mod is what make having 16 competitors possible.
 
 - HPRCopFix asi mod:
-  = Prevents AI cops from attacking you if you are also a cop
-  = AI cop busts/wrecks will also count towards your medal progress
-  = Allows the "Race Shutdown" scene to play properly if an AI cop wrecks the last racer
+  - Prevents AI cops from attacking you if you are also a cop
+  - AI cop busts/wrecks will also count towards your medal progress
+  - Allows the "Race Shutdown" scene to play properly if an AI cop wrecks the last racer
 
 - HPRCopTechDmg asi mod, controls the amount of damage AI cop pursuit techs deal in cop career
 
