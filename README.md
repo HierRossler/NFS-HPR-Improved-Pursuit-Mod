@@ -3,7 +3,7 @@ IMPORTANT
 I haven't tested the ASI mods in other people's installs, they're working properly for me
 but there's no guarantee it works for everyone, i hope they do
 
-I included the asi mods source code in the "Source Code" folder
+I included the asi mods source code in the "Source Code" zip
 
 How to install:
 Backup your original files and game folder first, then
