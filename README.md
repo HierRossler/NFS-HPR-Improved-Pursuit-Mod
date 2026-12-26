@@ -6,8 +6,12 @@ but there's no guarantee it works for everyone, i hope they do
 I included the asi mods source code in the "Source Code" zip
 
 How to install:
-Backup your original files and game folder first, then
-Copy these files into the folder that has "NFS11Remastered.exe"
+Backup your original files and game folder first, then choose
+between the "High Racer HP" and "Low Racer HP", Low Racer HP version
+has lowered AI racer HP in cop career Hot Pursuit
+
+Once you've chosen a version, copy the files into the folder you choose
+into your main game folder, the folder with "NFS11Remastered.exe"
 
 What's in the mod:
 - HPRMaxComp asi mod, this mod is what make having 16 competitors possible.
