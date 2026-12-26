@@ -1,48 +1,40 @@
+# Improved Pursuit
 
-IMPORTANT
-I haven't tested the ASI mods in other people's installs, they're working properly for me
-but there's no guarantee it works for everyone, i hope they do
+A mod for Need for Speed Hot Pursuit Remastered that allows up to 16 competitors in one event.
 
-I included the asi mods source code in the "Source Code" zip
+**IMPORTANT:** I haven't tested the ASI mods in other people's installs. They're working properly for me, but there's no guarantee it works for everyone, I hope they do.
 
-How to install:
-Backup your original files and game folder first, then choose
-between the "High Racer HP" and "Low Racer HP", Low Racer HP version
-has lowered AI racer HP in cop career Hot Pursuit
+# Installation
 
-Once you've chosen a version, copy the files into the folder you choose
-into your main game folder, the folder with "NFS11Remastered.exe"
+1. Download the latest [release](../../releases/latest).
+2. Back up your original files and game folder.
+3. Choose between "High Racer HP" and "Low Racer HP". The low version has lowered AI racer HP in cop career Hot Pursuit.
+4. Copy the files inside the folder you chose into your main game folder, the one with "NFS11Remastered.exe".
 
-What's in the mod:
-- HPRMaxComp asi mod, this mod is what make having 16 competitors possible
+# What's in the mod
 
-- HPRCopFix asi mod:
+- **HPRMaxComp:** makes having 16 competitors possible
+- **HPRCopFix:**
   - Prevents AI cops from attacking you if you are also a cop
-  - AI cop busts/wrecks will also count towards your medal progress
+  - AI cop busts/wrecks also count towards your medal progress
   - Allows the "Race Shutdown" scene to play properly if an AI cop wrecks the last racer
+- **HPRCopTechDmg:** controls the amount of damage AI cop pursuit techs deal in cop career
+- **HPRHeliFix:** prevents the helicopter from targeting other cops, including the player, in cop career
+- **HPRNoCopBust:** prevents the player from using the "park bust" mechanic in Interceptor events. I think Interceptor events are already easy as they are, but feel free to remove this if you don't like it
+- **HPRRacerTech:** improves the way AIs use their techs in Hot Pursuit events, for both racer and cop career
+- **Event changes:** many events are changed, including Seacrest Tour, which is now a 91 km Hot Pursuit, and the first five cop career Hot Pursuits, which now have 16 competitors
+- **Hardline+ values:** more damage taken for the player, and better nitrous overall for racers
+- **Smaller SUV roadblock hitbox:** seriously, the hitbox is way bigger than the car model
 
-- HPRCopTechDmg asi mod, controls the amount of damage AI cop pursuit techs deal in cop career
+# Source code
 
-- HPRHeliFix asi mod, prevents the helicopter from targeting other cops, including player in cop career
+The source code of the ASI mods is in "Source Code.zip".
 
-- HPRNoCopBust asi mod, prevents player from using the "park bust" mechanic in Interceptor event,
-  i think Interceptor events are already easy as they are, but feel free to remove this if you don't like it
+# Credits
 
-- HPRRacerTech asi mod, improves the way AIs use their techs in Hot Pursuit events, for both racer and cop career
-
-- Changes to many events inside the BNDL files, including Seacrest Tour that's now a 91 KM Hot Pursuit,
-  and the first five cop career Hot Pursuits having 16 competitors instead of 8
-
-- I decided to use some hardline+ values in the BNDL files, they are; more damage taken for player,
-  and better nitrous overall for racers
-
-- Last but not least, smaller hitbox for SUV roadblock, seriously the hitbox is way bigger than the car model
-
-Credits:
 - EA and Criterion for the game
 - ThirteenAG for the Ultimate ASI Loader
 
-AI Disclosure
-I use both Claude Opus and Gemini Neon for these mods, you had to dig into the game's executable in order
-to do many these modifications, since many of the game's mechanics and AI behaviors are contained inside it.
-My skill, to put it frankly, is simply not good enough to make these modifications myself.
+# AI disclosure
+
+I use both Claude Opus and Gemini Neon for these mods. You have to dig into the game's executable to do many of these modifications, since many of the game's mechanics and AI behaviors are contained inside it. My skill, to put it frankly, is simply not good enough to make these modifications myself.
