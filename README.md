@@ -41,3 +41,8 @@ What's in the mod:
 Credits:
 - EA and Criterion for the game
 - ThirteenAG for the Ultimate ASI Loader
+
+AI Disclosure
+I use both Claude Opus and Gemini Neon for these mods, you had to dig into the game's executable in order
+to do many these modifications, since many of the game's mechanics and AI behaviors are contained inside it.
+My skill, to put it frankly, is simply not good enough to make these modifications myself.
