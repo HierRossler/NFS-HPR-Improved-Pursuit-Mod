@@ -36,7 +36,7 @@ A collection of ASI mods for Need for Speed Hot Pursuit Remastered that revamps 
 
 # Source code
 
-The source code of the ASI mods is in "Source Code.zip".
+The source code of the ASI mods is in "Source Code.zip"
 
 # Credits
 
