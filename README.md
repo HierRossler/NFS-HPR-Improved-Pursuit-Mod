@@ -1,6 +1,6 @@
 # Improved Pursuit
 
-A mod for Need for Speed Hot Pursuit Remastered that revamps Hot Pursuit events and mechanics, including 16 competitors in a single event.
+A collection of ASI mods for Need for Speed Hot Pursuit Remastered that revamps Hot Pursuit events and mechanics, including 16 competitors in a single event.
 
 **IMPORTANT:** I haven't tested the ASI mods in other people's installs. They're working properly for me, but there's no guarantee it works for everyone, I hope they do.
 
