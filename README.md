@@ -30,7 +30,7 @@ A collection of ASI mods for Need for Speed Hot Pursuit Remastered that revamps 
 
 - Changes to many events inside the BNDL files, including Seacrest Tour that's now a 91 KM Hot Pursuit, and the first five cop career Hot Pursuits having 16 competitors instead of 8.
 
-- I kept some hardline+ values in the BNDL files, they are; more damage taken from player, and better nitrous overall for racers.
+- I use some hardline+ values in the BNDL files, they are; more damage taken from player, and better nitrous overall for racers.
 
 - **Smaller SUV roadblock hitbox:** seriously, the hitbox is way bigger than the car model.
 
