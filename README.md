@@ -14,7 +14,7 @@ Once you've chosen a version, copy the files into the folder you choose
 into your main game folder, the folder with "NFS11Remastered.exe"
 
 What's in the mod:
-- HPRMaxComp asi mod, this mod is what make having 16 competitors possible.
+- HPRMaxComp asi mod, this mod is what make having 16 competitors possible
 
 - HPRCopFix asi mod:
   - Prevents AI cops from attacking you if you are also a cop
