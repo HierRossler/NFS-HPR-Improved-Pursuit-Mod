@@ -23,7 +23,7 @@ What's in the mod:
 
 - HPRCopTechDmg asi mod, controls the amount of damage AI cop pursuit techs deal in cop career
 
-- HPRHeliFix asi mod, prevents the helicopter from targeting other cops, including player
+- HPRHeliFix asi mod, prevents the helicopter from targeting other cops, including player in cop career
 
 - HPRNoCopBust asi mod, prevents player from using the "park bust" mechanic in Interceptor event,
   i think Interceptor events are already easy as they are, but feel free to remove this if you don't like it
